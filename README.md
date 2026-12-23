@@ -14,17 +14,6 @@ I wanted a journal that feels like a place, not a text box. When I write somethi
 |---|---|
 | ![Bookshelf](docs/screenshots/bookshelf-shelving.jpg) | ![Phone](docs/screenshots/mobile-writing.jpg) |
 
-## How this was built: AI-assisted, human-directed
-
-This project was built **with AI assistance**. I want it to be obvious which parts are my own work.
-
-| Work | Who |
-|---|---|
-| The idea, the brief, the room and character references, and the direction to keep the character true to my reference sheet | Me |
-| The app code, the 3D asset pipeline, the tests and the first draft of this README | AI-assisted: Claude (Anthropic) |
-
-The screenshots are unedited captures of the running app.
-
 ## Tech stack
 
 Vite, React, TypeScript, Three.js, zustand, IndexedDB (`idb`), optional Supabase, Vitest, Playwright, and Python with Blender (`bpy`) for the assets.
