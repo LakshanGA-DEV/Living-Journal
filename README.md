@@ -2,6 +2,8 @@
 
 [![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
+**[Live demo](https://living-journal-spartanz8.vercel.app/)**: no account needed, and entries stay in your own browser.
+
 I wanted a journal that feels like a place, not a text box. When I write something, a young man walks to his desk, pulls out the chair, sits down and writes it by hand, one stroke at a time. The light in the room follows my real clock, and every entry becomes a book on the shelf.
 
 ![The room before sunset](docs/screenshots/full-room.jpg)
